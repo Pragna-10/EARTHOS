@@ -1,0 +1,44 @@
+[
+  {
+    "explanation_id": "exp-b29b2248",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "timestamp_utc": "2026-12-19T08:21:23Z"
+  },
+  {
+    "explanation_id": "exp-456fd7c9",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "timestamp_utc": "2026-12-19T08:21:22Z"
+  },
+  {
+    "explanation_id": "exp-3b6bf86f",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "timestamp_utc": "2026-12-19T07:36:44Z"
+  },
+  {
+    "explanation_id": "exp-b4a77a8f",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "timestamp_utc": "2026-12-19T07:36:43Z"
+  },
+  {
+    "explanation_id": "exp-c4a93ef7",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "timestamp_utc": "2026-12-19T07:19:28Z"
+  },
+  {
+    "explanation_id": "exp-bf8a5905",
+    "type": "local_prediction",
+    "locality_id": "central-kolkata",
+    "model_id": "pred-lst_c-random_forest-4d3a46",
+    "timestamp_utc": "2026-12-19T07:10:46Z"
+  }
+]

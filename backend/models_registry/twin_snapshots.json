@@ -1,0 +1,89 @@
+[
+  {
+    "snapshot_id": "snap-34bedbe1",
+    "created_utc": "2026-12-19T07:11:59Z",
+    "state": {
+      "city": "Kolkata, India",
+      "crs": "EPSG:32645 / WGS84",
+      "requested_date": "2026-12-19",
+      "data_freshness": {
+        "weather_last_updated_utc": "2026-12-19T07:10:45Z",
+        "weather_classification": "OBSERVED",
+        "sensors_online": 0,
+        "sensors_total": 3,
+        "physical_sensors": 0,
+        "checked_utc": "2026-12-19T07:11:57Z"
+      },
+      "weather": {
+        "city_id": "kolkata",
+        "temperature_2m_c": 21.0,
+        "relative_humidity_pct": 50.0,
+        "wind_speed_kmh": 8.6,
+        "wind_direction_deg": 337.0,
+        "precipitation_mm": 0.0,
+        "cloud_cover_pct": 84.0,
+        "solar_radiation_wm2": null,
+        "provenance": {
+          "source": "Open-Meteo Forecast API (api.open-meteo.com)",
+          "acquisition_date": "2026-12-19",
+          "spatial_resolution": "~11 km NWP grid",
+          "processing_method": "Direct JSON ingestion of current 2m/10m meteorological fields",
+          "data_quality": "Verified open-access meteorological feed",
+          "data_classification": "OBSERVED",
+          "last_updated_utc": "2026-12-19T07:10:45Z",
+          "uncertainty_note": "Regional NWP grid cell; does not replace street-level microclimate sensors."
+        }
+      },
+      "localities_count": 9,
+      "prediction_summary": {
+        "model_id": "pred-lst_c-random_forest-4d3a46",
+        "mean_lst_c": 36.02,
+        "mean_spread_c": 0.128,
+        "classification": "SAMPLE_CALIBRATED_BASELINE"
+      },
+      "active_scenario": {
+        "scenario_id": "cool-tree-first",
+        "name": "Scenario A \u2014 Tree-First Strategy (Central Kolkata)",
+        "lst_delta_c": -0.0,
+        "classification": "MODELLED_COUNTERFACTUAL_ESTIMATE"
+      },
+      "layers": [
+        {
+          "layer_id": "buildings",
+          "name": "3D Urban Morphology",
+          "source": "OSM-aligned Synthetic Footprints",
+          "resolution": "Building-scale",
+          "classification": "DEMO_DATA"
+        },
+        {
+          "layer_id": "sensors",
+          "name": "SENSORGRID Telemetry",
+          "source": "SQLAlchemy SensorGrid DB",
+          "resolution": "Point stations",
+          "classification": "DEMO_AND_PHYSICAL"
+        },
+        {
+          "layer_id": "weather",
+          "name": "Kolkata Meteorology",
+          "source": "Open-Meteo API / Fallback",
+          "resolution": "~11 km NWP",
+          "classification": "OBSERVED_OR_FALLBACK"
+        },
+        {
+          "layer_id": "prediction_lst",
+          "name": "PREDICT Spatial LST",
+          "source": "EARTHOS PREDICT RF",
+          "resolution": "~1.2 km (16x16)",
+          "classification": "EXPERIMENTAL_ML"
+        },
+        {
+          "layer_id": "cool_scenario",
+          "name": "COOL Counterfactuals",
+          "source": "EARTHOS COOL Engine",
+          "resolution": "~1.2 km (16x16)",
+          "classification": "MODELLED_COUNTERFACTUAL"
+        }
+      ]
+    }
+  }
+]

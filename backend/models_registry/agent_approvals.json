@@ -1,0 +1,373 @@
+[
+  {
+    "approval_id": "apr-59f031a6",
+    "task_id": "agt-ee3be3c6",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 salt-lake' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 salt-lake",
+      "locality_id": "salt-lake",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "pending",
+    "created_utc": "2026-12-19T07:37:10Z",
+    "resolved_utc": null,
+    "resolution_note": null
+  },
+  {
+    "approval_id": "apr-22769743",
+    "task_id": "agt-03891a99",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "approved",
+    "created_utc": "2026-12-19T07:26:53Z",
+    "resolved_utc": "2026-12-19T07:26:57Z",
+    "resolution_note": "Approved in EARTHOS AI Command"
+  },
+  {
+    "approval_id": "apr-55d8bf0b",
+    "task_id": "agt-b6148267",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "pending",
+    "created_utc": "2026-12-19T07:04:13Z",
+    "resolved_utc": null,
+    "resolution_note": null
+  },
+  {
+    "approval_id": "apr-ccf019e4",
+    "task_id": "agt-18786d22",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "approved",
+    "created_utc": "2026-12-19T07:03:59Z",
+    "resolved_utc": "2026-12-19T07:04:01Z",
+    "resolution_note": "Pytest approve"
+  },
+  {
+    "approval_id": "apr-b500ed55",
+    "task_id": "agt-6495ef24",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "approved",
+    "created_utc": "2026-12-19T07:02:19Z",
+    "resolved_utc": "2026-12-19T07:02:19Z",
+    "resolution_note": "Pytest approve"
+  },
+  {
+    "approval_id": "apr-359254ac",
+    "task_id": "agt-663a0c90",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "pending",
+    "created_utc": "2026-12-19T06:55:44Z",
+    "resolved_utc": null,
+    "resolution_note": null
+  },
+  {
+    "approval_id": "apr-1fb52b4c",
+    "task_id": "agt-6dd09d6b",
+    "action_type": "save_cool_scenario",
+    "description": "Save recommended scenario 'Agent Recommended \u2014 howrah' to EARTHOS COOL",
+    "payload": {
+      "name": "Agent Recommended \u2014 howrah",
+      "locality_id": "howrah",
+      "growth_horizon": "year_5",
+      "interventions": [
+        {
+          "id": "agent-tree",
+          "type": "tree_planting",
+          "label": "400 Urban Trees",
+          "tree_count": 400,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 25000.0,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        },
+        {
+          "id": "agent-roof",
+          "type": "cool_roofs",
+          "label": "10,417 m\u00b2 Cool Roofs",
+          "tree_count": 300,
+          "mature_canopy_diameter_m": 7.5,
+          "survival_rate_pct": 78.0,
+          "tree_species_class": "generic_broadleaf",
+          "roof_area_m2": 10416.666666666666,
+          "target_albedo": 0.72,
+          "baseline_albedo": 0.2,
+          "substrate_depth_cm": 15.0,
+          "irrigated": true,
+          "corridor_length_km": 2.0,
+          "corridor_width_m": 12.0,
+          "surface_area_m2": 15000.0,
+          "surface_material": "permeable_paver"
+        }
+      ]
+    },
+    "status": "approved",
+    "created_utc": "2026-12-19T06:55:34Z",
+    "resolved_utc": "2026-12-19T06:55:34Z",
+    "resolution_note": "Pytest approve"
+  }
+]

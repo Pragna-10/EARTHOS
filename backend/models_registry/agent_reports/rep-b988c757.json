@@ -1,0 +1,393 @@
+{
+  "report_id": "rep-b988c757",
+  "task_id": "agt-6495ef24",
+  "generated_utc": "2026-12-19T07:02:19Z",
+  "mode": "Rule-based investigation",
+  "research_question": "Investigate the hottest neighbourhoods in Kolkata under \u20b950 lakh.",
+  "study_area": "kolkata",
+  "executive_summary": "Investigated 3 priority Kolkata localities under Rule-based investigation. Top priority: Howrah Riverfront (modelled counterfactual \u0394LST -0.004 \u00b0C, est. initial cost \u20b93,500,000).",
+  "datasets_and_quality": {
+    "locality_id": "howrah",
+    "cell_count": 50,
+    "total_area_km2": 74.0,
+    "eligible_roof_m2": 20838400.0,
+    "eligible_open_m2": 11085200.0,
+    "baseline_lst_c": 37.15,
+    "baseline_air_temp_c": 32.8,
+    "baseline_ndvi": 0.169,
+    "existing_vegetation_pct": 9.0,
+    "building_density": 0.88,
+    "impervious_pct": 76.4,
+    "weather_temp_2m_c": 21.0,
+    "data_coverage_score": 0.666,
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE",
+    "row_indices": [
+      768,
+      769,
+      770,
+      771,
+      772,
+      784,
+      785,
+      786,
+      787,
+      788,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822,
+      832,
+      833,
+      834,
+      835,
+      836,
+      837,
+      848,
+      849,
+      850,
+      851,
+      852,
+      853,
+      864,
+      865,
+      866,
+      867,
+      868,
+      880,
+      881,
+      882,
+      883,
+      884,
+      896,
+      897,
+      898,
+      912,
+      913
+    ]
+  },
+  "tool_calls": [
+    {
+      "call_id": "call-6195d499",
+      "tool_name": "investigate_heat_hotspots",
+      "arguments": {
+        "target_variable": "lst_c"
+      },
+      "status": "success",
+      "data_source": "EARTHOS Kolkata Feature Matrix (kolkata-predict-v0.1)",
+      "timestamp_utc": "2026-12-19T07:02:15Z",
+      "warnings": [],
+      "summary": "Executed investigate_heat_hotspots successfully"
+    },
+    {
+      "call_id": "call-d0d972f8",
+      "tool_name": "inspect_sensor_network",
+      "arguments": {},
+      "status": "success",
+      "data_source": "EARTHOS SENSORGRID SQLAlchemy DB",
+      "timestamp_utc": "2026-12-19T07:02:15Z",
+      "warnings": [],
+      "summary": "Executed inspect_sensor_network successfully"
+    },
+    {
+      "call_id": "call-c43b5d51",
+      "tool_name": "rank_climate_hotspots",
+      "arguments": {
+        "weights": {
+          "heat_exposure": 0.35,
+          "vegetation_deficit": 0.25,
+          "urban_morphology": 0.15,
+          "data_confidence": 0.15,
+          "cost_efficiency": 0.1
+        },
+        "budget_inr": 5000000.0
+      },
+      "status": "success",
+      "data_source": "EARTHOS Multi-Criteria Prioritisation Engine",
+      "timestamp_utc": "2026-12-19T07:02:16Z",
+      "warnings": [],
+      "summary": "Executed rank_climate_hotspots successfully"
+    },
+    {
+      "call_id": "call-9354019f",
+      "tool_name": "analyse_neighbourhood",
+      "arguments": {
+        "locality_id": "howrah"
+      },
+      "status": "success",
+      "data_source": "EARTHOS UrbanVerse + Kolkata Baseline Morphology",
+      "timestamp_utc": "2026-12-19T07:02:16Z",
+      "warnings": [],
+      "summary": "Executed analyse_neighbourhood successfully"
+    },
+    {
+      "call_id": "call-7c858d54",
+      "tool_name": "predict_neighbourhood_heat",
+      "arguments": {
+        "target_variable": "lst_c"
+      },
+      "status": "success",
+      "data_source": "EARTHOS PREDICT (pred-lst_c-random_forest-235f98)",
+      "timestamp_utc": "2026-12-19T07:02:16Z",
+      "warnings": [],
+      "summary": "Executed predict_neighbourhood_heat successfully"
+    },
+    {
+      "call_id": "call-0609584b",
+      "tool_name": "simulate_climate_intervention",
+      "arguments": {
+        "locality_id": "howrah",
+        "growth_horizon": "year_5",
+        "tree_count": 400,
+        "cool_roof_m2": 10416.666666666666
+      },
+      "status": "success",
+      "data_source": "EARTHOS COOL Counterfactual Engine",
+      "timestamp_utc": "2026-12-19T07:02:17Z",
+      "warnings": [],
+      "summary": "Executed simulate_climate_intervention successfully"
+    },
+    {
+      "call_id": "call-82a4c67e",
+      "tool_name": "simulate_climate_intervention",
+      "arguments": {
+        "locality_id": "central-kolkata",
+        "growth_horizon": "year_5",
+        "tree_count": 400,
+        "cool_roof_m2": 10416.666666666666
+      },
+      "status": "success",
+      "data_source": "EARTHOS COOL Counterfactual Engine",
+      "timestamp_utc": "2026-12-19T07:02:18Z",
+      "warnings": [],
+      "summary": "Executed simulate_climate_intervention successfully"
+    },
+    {
+      "call_id": "call-2eb919b3",
+      "tool_name": "estimate_intervention_cost",
+      "arguments": {
+        "tree_count": 400,
+        "cool_roof_m2": 10416.666666666666
+      },
+      "status": "success",
+      "data_source": "EARTHOS COOL Cost Model (INR \u20b9)",
+      "timestamp_utc": "2026-12-19T07:02:18Z",
+      "warnings": [],
+      "summary": "Executed estimate_intervention_cost successfully"
+    },
+    {
+      "call_id": "call-fbd80149",
+      "tool_name": "compare_adaptation_scenarios",
+      "arguments": {},
+      "status": "success",
+      "data_source": "EARTHOS COOL Scenario Comparison",
+      "timestamp_utc": "2026-12-19T07:02:19Z",
+      "warnings": [],
+      "summary": "Executed compare_adaptation_scenarios successfully"
+    },
+    {
+      "call_id": "call-0c91e189",
+      "tool_name": "identify_research_gaps",
+      "arguments": {},
+      "status": "success",
+      "data_source": "EARTHOS Research Gap Detector",
+      "timestamp_utc": "2026-12-19T07:02:19Z",
+      "warnings": [],
+      "summary": "Executed identify_research_gaps successfully"
+    },
+    {
+      "call_id": "call-840d688a",
+      "tool_name": "retrieve_climate_evidence",
+      "arguments": {
+        "query": "cool_roofs tree_planting lst"
+      },
+      "status": "success",
+      "data_source": "EARTHOS Curated Scientific Evidence Library",
+      "timestamp_utc": "2026-12-19T07:02:19Z",
+      "warnings": [],
+      "summary": "Executed retrieve_climate_evidence successfully"
+    }
+  ],
+  "evidence": [
+    {
+      "claim_id": "ev-hotspot",
+      "claim": "central-kolkata shows the highest baseline lst_c (37.4 \u00b0C).",
+      "supporting_data": "Mean 37.4 \u00b0C, NDVI 0.179, Area 22.2 km\u00b2",
+      "data_source": "EARTHOS Kolkata Feature Matrix (kolkata-predict-v0.1)",
+      "acquisition_date": "2026-12-19",
+      "calculation_or_model": "Spatial aggregation across 16x16 EPSG:32645 grid",
+      "uncertainty_or_confidence": "Coverage score 0.761",
+      "limitations": "Sample-calibrated baseline grid; not direct ward-level census."
+    },
+    {
+      "claim_id": "ev-sensors",
+      "claim": "Zero physical ESP32 nodes connected; only virtual DEMO devices are present.",
+      "supporting_data": "Total devices: 3 (Physical: 0, Demo: 3)",
+      "data_source": "EARTHOS SENSORGRID SQLAlchemy DB",
+      "acquisition_date": "2026-12-19",
+      "calculation_or_model": "SQLAlchemy SensorGrid device & heartbeat query",
+      "uncertainty_or_confidence": "Physical coverage = 0 until ESP32 hardware is deployed",
+      "limitations": "Virtual demo devices cannot validate physical microclimate cooling."
+    },
+    {
+      "claim_id": "ev-predict",
+      "claim": "PREDICT (random_forest) estimates citywide mean 36.02 \u00b0C (LST).",
+      "supporting_data": "Mean RF spread \u00b10.128 \u00b0C; 135 low-coverage cells",
+      "data_source": "EARTHOS PREDICT (pred-lst_c-random_forest-235f98)",
+      "acquisition_date": "2026-12-19",
+      "calculation_or_model": "RandomForestRegressor (pred-lst_c-random_forest-235f98)",
+      "uncertainty_or_confidence": "RF ensemble spread \u00b10.128 \u00b0C",
+      "limitations": "RF spread is an ensemble diagnostic, not a calibrated confidence interval."
+    },
+    {
+      "claim_id": "ev-lit",
+      "claim": "High-albedo cool roofs substantially lower roof surface temperatures and building cooling loads; city-scale air-temperature effects depend on treated area fraction and boundary-layer mixing.",
+      "supporting_data": "M. Santamouris (2014) \u2014 Cooling the cities \u2013 A review of reflective and green roof mitigation technologies to fight heat island and improve comfort in urban environments",
+      "data_source": "https://doi.org/10.1016/j.solener.2012.07.003",
+      "acquisition_date": "2014",
+      "calculation_or_model": "Curated peer-reviewed literature",
+      "uncertainty_or_confidence": "Peer-reviewed synthesis",
+      "limitations": "Surface temperature reductions cannot be equated 1:1 with pedestrian-level air temperature drops."
+    }
+  ],
+  "recommendations": [
+    {
+      "rank": 1,
+      "locality_id": "howrah",
+      "locality_name": "Howrah Riverfront",
+      "composite_score": 0.8247,
+      "component_scores": {
+        "heat_exposure": 0.92,
+        "vegetation_deficit": 0.743,
+        "urban_morphology": 0.88,
+        "data_confidence": 0.666,
+        "cost_efficiency": 0.85
+      },
+      "recommended_intervention": "400 Urban Trees + 10,417 m\u00b2 Cool Roofs (Year 5 Horizon)",
+      "estimated_cost_inr": 3500000.0,
+      "expected_lst_delta_c": -0.004,
+      "uncertainty_p10_p90": "-0.005 to -0.003 \u00b0C",
+      "evidence_quality": "Moderate (Sample-calibrated + Demo Sensors)",
+      "reason": "Ranked #1 (score 0.8247) due to 38.1 \u00b0C baseline LST, 9.0% tree cover, and 0.666 coverage.",
+      "cool_scenario_payload": {
+        "name": "Agent Recommended \u2014 howrah",
+        "locality_id": "howrah",
+        "growth_horizon": "year_5",
+        "interventions": [
+          {
+            "id": "agent-tree",
+            "type": "tree_planting",
+            "label": "400 Urban Trees",
+            "tree_count": 400,
+            "mature_canopy_diameter_m": 7.5,
+            "survival_rate_pct": 78.0,
+            "tree_species_class": "generic_broadleaf",
+            "roof_area_m2": 25000.0,
+            "target_albedo": 0.72,
+            "baseline_albedo": 0.2,
+            "substrate_depth_cm": 15.0,
+            "irrigated": true,
+            "corridor_length_km": 2.0,
+            "corridor_width_m": 12.0,
+            "surface_area_m2": 15000.0,
+            "surface_material": "permeable_paver"
+          },
+          {
+            "id": "agent-roof",
+            "type": "cool_roofs",
+            "label": "10,417 m\u00b2 Cool Roofs",
+            "tree_count": 300,
+            "mature_canopy_diameter_m": 7.5,
+            "survival_rate_pct": 78.0,
+            "tree_species_class": "generic_broadleaf",
+            "roof_area_m2": 10416.666666666666,
+            "target_albedo": 0.72,
+            "baseline_albedo": 0.2,
+            "substrate_depth_cm": 15.0,
+            "irrigated": true,
+            "corridor_length_km": 2.0,
+            "corridor_width_m": 12.0,
+            "surface_area_m2": 15000.0,
+            "surface_material": "permeable_paver"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "central-kolkata",
+      "locality_name": "Central Kolkata",
+      "composite_score": 0.7695,
+      "component_scores": {
+        "heat_exposure": 0.78,
+        "vegetation_deficit": 0.686,
+        "urban_morphology": 0.84,
+        "data_confidence": 0.761,
+        "cost_efficiency": 0.85
+      },
+      "recommended_intervention": "400 Urban Trees + 10,417 m\u00b2 Cool Roofs (Year 5 Horizon)",
+      "estimated_cost_inr": 3500000.0,
+      "expected_lst_delta_c": -0.003,
+      "uncertainty_p10_p90": "-0.004 to -0.003 \u00b0C",
+      "evidence_quality": "Moderate (Sample-calibrated + Demo Sensors)",
+      "reason": "Ranked #2 (score 0.7695) due to 37.4 \u00b0C baseline LST, 11.0% tree cover, and 0.761 coverage.",
+      "cool_scenario_payload": {
+        "name": "Agent Recommended \u2014 central-kolkata",
+        "locality_id": "central-kolkata",
+        "growth_horizon": "year_5",
+        "interventions": [
+          {
+            "id": "agent-tree",
+            "type": "tree_planting",
+            "label": "400 Urban Trees",
+            "tree_count": 400,
+            "mature_canopy_diameter_m": 7.5,
+            "survival_rate_pct": 78.0,
+            "tree_species_class": "generic_broadleaf",
+            "roof_area_m2": 25000.0,
+            "target_albedo": 0.72,
+            "baseline_albedo": 0.2,
+            "substrate_depth_cm": 15.0,
+            "irrigated": true,
+            "corridor_length_km": 2.0,
+            "corridor_width_m": 12.0,
+            "surface_area_m2": 15000.0,
+            "surface_material": "permeable_paver"
+          },
+          {
+            "id": "agent-roof",
+            "type": "cool_roofs",
+            "label": "10,417 m\u00b2 Cool Roofs",
+            "tree_count": 300,
+            "mature_canopy_diameter_m": 7.5,
+            "survival_rate_pct": 78.0,
+            "tree_species_class": "generic_broadleaf",
+            "roof_area_m2": 10416.666666666666,
+            "target_albedo": 0.72,
+            "baseline_albedo": 0.2,
+            "substrate_depth_cm": 15.0,
+            "irrigated": true,
+            "corridor_length_km": 2.0,
+            "corridor_width_m": 12.0,
+            "surface_area_m2": 15000.0,
+            "surface_material": "permeable_paver"
+          }
+        ]
+      }
+    }
+  ],
+  "research_gaps": [
+    "Low sensor/data coverage (<0.65) in localities: ['behala', 'dum-dum', 'garia', 'new-town']",
+    "Zero physical ESP32 nodes connected; only virtual DEMO devices are present.",
+    "Satellite raster processing currently uses calibrated 64x64 sample arrays rather than raw 10m/30m COG windows.",
+    "Ward-level official KMC boundaries and pedestrian counts are not yet ingested."
+  ]
+}

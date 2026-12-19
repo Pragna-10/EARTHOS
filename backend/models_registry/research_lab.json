@@ -1,0 +1,56 @@
+{
+  "projects": [
+    {
+      "project_id": "proj-kolkata-uhi",
+      "title": "Kolkata Urban Heat Island & Adaptation Resilience",
+      "research_question": "How effectively do urban morphology and sensor fusion explain neighbourhood heat disparities in Kolkata?",
+      "hypothesis": "Combining Sentinel-2 vegetation, urban morphology, and quality-controlled ground sensors improves spatial air-temperature estimation.",
+      "study_area": "Kolkata, West Bengal, India (EPSG:32645)",
+      "created_utc": "2026-12-19T06:00:00Z"
+    }
+  ],
+  "datasets": [
+    {
+      "dataset_id": "ds-kolkata-stac-s2",
+      "name": "Element84 Sentinel-2 L2A STAC Catalog (Kolkata)",
+      "provider": "Element84 Earth Search STAC",
+      "crs": "EPSG:32645",
+      "resolution": "10 m native / 64x64 preview",
+      "version": "v1.0",
+      "parent_id": null,
+      "registered_utc": "2026-12-19T06:00:00Z"
+    },
+    {
+      "dataset_id": "ds-kolkata-features-v01",
+      "name": "Kolkata Spatiotemporal Feature Matrix",
+      "provider": "EARTHOS PREDICT Pipeline",
+      "crs": "EPSG:32645",
+      "resolution": "~1.2 km (16x16 grid)",
+      "version": "kolkata-predict-v0.1",
+      "parent_id": "ds-kolkata-stac-s2",
+      "registered_utc": "2026-12-19T06:00:00Z"
+    }
+  ],
+  "experiments": [
+    {
+      "experiment_id": "exp-980907b4",
+      "title": "Pytest Repro",
+      "target_variable": "lst_c",
+      "model_type": "random_forest",
+      "validation_method": "spatial_block",
+      "model_id": "pred-lst_c-random_forest-183947",
+      "metrics": {
+        "mae": 0.2079,
+        "rmse": 0.2827,
+        "r2": 0.9791,
+        "train_samples": 704,
+        "test_samples": 320,
+        "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+        "temporal_period": "2026-03-15 to 2026-12-19",
+        "insufficient_data_warning": null
+      },
+      "seed": 42,
+      "created_utc": "2026-12-19T07:12:17Z"
+    }
+  ]
+}

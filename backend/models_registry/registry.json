@@ -1,0 +1,660 @@
+[
+  {
+    "model_id": "pred-lst_c-random_forest-4bacf1",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T07:12:19Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-4bacf1.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-lst_c-random_forest-183947",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T07:12:15Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-183947.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-lst_c-random_forest-4d3a46",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T07:02:47Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-4d3a46.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-lst_c-random_forest-235f98",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T06:55:51Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-235f98.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-lst_c-random_forest-66ca85",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T06:50:53Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-66ca85.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-air_temp_c-random_forest-7d2577",
+    "model_type": "random_forest",
+    "target_variable": "air_temp_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T06:50:37Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.0923,
+      "rmse": 0.1306,
+      "r2": 0.9839,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.3693,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.304,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.2366,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.0517,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0271,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0042,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0017,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0013,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0006,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-air_temp_c-random_forest-7d2577.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  },
+  {
+    "model_id": "pred-lst_c-random_forest-8bb479",
+    "model_type": "random_forest",
+    "target_variable": "lst_c",
+    "feature_list": [
+      "ndvi",
+      "tree_cover_pct",
+      "dist_to_green_km",
+      "building_density",
+      "impervious_pct",
+      "road_density",
+      "water_proximity_factor",
+      "weather_temp_2m_c",
+      "relative_humidity_pct",
+      "wind_speed_kmh",
+      "hour_of_day",
+      "month"
+    ],
+    "training_date_utc": "2026-12-19T06:45:56Z",
+    "dataset_version": "kolkata-predict-v0.1",
+    "training_period": "2026-03-15 to 2026-12-19",
+    "validation_strategy": "spatial_block",
+    "metrics": {
+      "mae": 0.2079,
+      "rmse": 0.2827,
+      "r2": 0.9791,
+      "train_samples": 704,
+      "test_samples": 320,
+      "validation_method": "spatial_block (Non-overlapping 4x4 spatial blocks holdout: ['B_0_3', 'B_2_2', 'B_2_3', 'B_3_2', 'B_3_3'])",
+      "temporal_period": "2026-03-15 to 2026-12-19",
+      "insufficient_data_warning": null
+    },
+    "feature_importances": [
+      {
+        "feature": "weather_temp_2m_c",
+        "importance": 0.346,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "hour_of_day",
+        "importance": 0.2572,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "impervious_pct",
+        "importance": 0.2393,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "ndvi",
+        "importance": 0.1099,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "month",
+        "importance": 0.0302,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "building_density",
+        "importance": 0.0054,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "tree_cover_pct",
+        "importance": 0.0047,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "dist_to_green_km",
+        "importance": 0.0035,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "road_density",
+        "importance": 0.0026,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      },
+      {
+        "feature": "water_proximity_factor",
+        "importance": 0.0011,
+        "note": "Model-intrinsic importance (does not establish causation)"
+      }
+    ],
+    "hyperparameters": {
+      "n_estimators": 80,
+      "max_depth": 10,
+      "random_state": 42
+    },
+    "model_file_path": "C:\\Users\\PRAGNA\\.gemini\\antigravity\\scratch\\EARTHOS\\backend\\models_registry\\pred-lst_c-random_forest-8bb479.joblib",
+    "software_version": "earthos-predict-0.1.0",
+    "status": "experimental",
+    "data_classification": "SAMPLE_CALIBRATED_BASELINE"
+  }
+]

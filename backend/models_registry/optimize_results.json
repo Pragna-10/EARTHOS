@@ -1,0 +1,437 @@
+[
+  {
+    "result_id": "opt-5c6b08fe",
+    "solver_name": "OR-Tools SCIP/CBC MIP",
+    "solver_status": "OPTIMAL",
+    "objective": "balanced",
+    "budget_inr": 500000.0,
+    "allocated_budget_inr": 500000.0,
+    "unallocated_budget_inr": 0.0,
+    "annual_maintenance_inr": 83700.0,
+    "lifecycle_cost_inr": 2525000.0,
+    "selected_allocations": [
+      {
+        "candidate_id": "cand-central-kolkata-trees",
+        "locality_id": "central-kolkata",
+        "locality_name": "Central Kolkata",
+        "latitude": 22.5726,
+        "longitude": 88.3639,
+        "intervention_type": "tree_planting",
+        "quantity": 10.0,
+        "unit_name": "trees",
+        "initial_cost_inr": 25000.0,
+        "annual_maintenance_inr": 4500.0,
+        "lifecycle_cost_inr": 137500.0,
+        "shade_m2": 220.0,
+        "stormwater_l": 450.0,
+        "thermal_score": 0.214,
+        "reason": "Selected under 'balanced' objective (baseline LST 37.4\u00b0C, equity mult 1.733)."
+      },
+      {
+        "candidate_id": "cand-howrah-trees",
+        "locality_id": "howrah",
+        "locality_name": "Howrah Riverfront",
+        "latitude": 22.585,
+        "longitude": 88.33,
+        "intervention_type": "tree_planting",
+        "quantity": 166.0,
+        "unit_name": "trees",
+        "initial_cost_inr": 415000.0,
+        "annual_maintenance_inr": 74700.0,
+        "lifecycle_cost_inr": 2282500.0,
+        "shade_m2": 3652.0,
+        "stormwater_l": 7470.0,
+        "thermal_score": 3.825,
+        "reason": "Selected under 'balanced' objective (baseline LST 38.1\u00b0C, equity mult 1.831)."
+      },
+      {
+        "candidate_id": "cand-howrah-coolroof",
+        "locality_id": "howrah",
+        "locality_name": "Howrah Riverfront",
+        "latitude": 22.585,
+        "longitude": 88.33,
+        "intervention_type": "cool_roofs",
+        "quantity": 250.0,
+        "unit_name": "m2",
+        "initial_cost_inr": 60000.0,
+        "annual_maintenance_inr": 4500.0,
+        "lifecycle_cost_inr": 105000.0,
+        "shade_m2": 0.0,
+        "stormwater_l": 0.0,
+        "thermal_score": 0.528,
+        "reason": "Selected under 'balanced' objective (baseline LST 38.1\u00b0C, equity mult 1.831)."
+      }
+    ],
+    "rejected_count": 42,
+    "summary": {
+      "strategy_name": "OR-Tools Optimized Strategy",
+      "total_initial_cost_inr": 500000.0,
+      "annual_maintenance_inr": 83700.0,
+      "lifecycle_cost_inr": 2525000.0,
+      "localities_covered": 2,
+      "interventions_selected": 3,
+      "total_shade_m2": 3872.0,
+      "total_stormwater_l": 7920.0,
+      "total_thermal_score": 4.567,
+      "constraint_violations": []
+    },
+    "baselines": [
+      {
+        "strategy_name": "Baseline 1: Equal Allocation",
+        "total_initial_cost_inr": 499500.0,
+        "annual_maintenance_inr": 89910.0,
+        "lifecycle_cost_inr": 2747250.0,
+        "localities_covered": 9,
+        "interventions_selected": 9,
+        "total_shade_m2": 4395.6,
+        "total_stormwater_l": 8991.0,
+        "total_thermal_score": 3.682,
+        "constraint_violations": [
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 2: Highest Hotspot First",
+        "total_initial_cost_inr": 500000.0,
+        "annual_maintenance_inr": 90000.0,
+        "lifecycle_cost_inr": 2750000.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 4400.0,
+        "total_stormwater_l": 9000.0,
+        "total_thermal_score": 4.608,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 3: Lowest Cost First",
+        "total_initial_cost_inr": 499992.0,
+        "annual_maintenance_inr": 37499.0,
+        "lifecycle_cost_inr": 874986.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 0.0,
+        "total_stormwater_l": 0.0,
+        "total_thermal_score": 4.079,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      }
+    ],
+    "binding_constraints": [
+      "Capital budget cap is binding",
+      "Minimum locality coverage (2) is binding"
+    ],
+    "infeasibility_reason": null,
+    "explanation": [
+      "OR-Tools MIP solver found OPTIMAL allocation.",
+      "Allocated \u20b9500,000 of \u20b9500,000 across 3 interventions in 2 Kolkata localities.",
+      "All land, rooftop mutual-exclusion, diversity, and geographic coverage constraints satisfied."
+    ],
+    "approval_status": "pending_approval",
+    "created_utc": "2026-12-19T07:27:05Z",
+    "request_params": {
+      "budget_inr": 500000.0,
+      "annual_maintenance_budget_inr": null,
+      "objective": "balanced",
+      "study_locality_id": null,
+      "implementation_horizon": "year_5",
+      "min_localities_covered": 2,
+      "max_interventions": 12,
+      "require_intervention_diversity": true,
+      "target_shade_m2": 1500.0,
+      "locked_candidate_ids": [],
+      "excluded_candidate_ids": [],
+      "weight_thermal": 0.45,
+      "weight_cobenefit": 0.35,
+      "weight_equity": 0.2
+    }
+  },
+  {
+    "result_id": "opt-91e23b78",
+    "solver_name": "OR-Tools SCIP/CBC MIP",
+    "solver_status": "OPTIMAL",
+    "objective": "balanced",
+    "budget_inr": 500000.0,
+    "allocated_budget_inr": 500000.0,
+    "unallocated_budget_inr": 0.0,
+    "annual_maintenance_inr": 83700.0,
+    "lifecycle_cost_inr": 2525000.0,
+    "selected_allocations": [
+      {
+        "candidate_id": "cand-central-kolkata-trees",
+        "locality_id": "central-kolkata",
+        "locality_name": "Central Kolkata",
+        "latitude": 22.5726,
+        "longitude": 88.3639,
+        "intervention_type": "tree_planting",
+        "quantity": 10.0,
+        "unit_name": "trees",
+        "initial_cost_inr": 25000.0,
+        "annual_maintenance_inr": 4500.0,
+        "lifecycle_cost_inr": 137500.0,
+        "shade_m2": 220.0,
+        "stormwater_l": 450.0,
+        "thermal_score": 0.214,
+        "reason": "Selected under 'balanced' objective (baseline LST 37.4\u00b0C, equity mult 1.733)."
+      },
+      {
+        "candidate_id": "cand-howrah-trees",
+        "locality_id": "howrah",
+        "locality_name": "Howrah Riverfront",
+        "latitude": 22.585,
+        "longitude": 88.33,
+        "intervention_type": "tree_planting",
+        "quantity": 166.0,
+        "unit_name": "trees",
+        "initial_cost_inr": 415000.0,
+        "annual_maintenance_inr": 74700.0,
+        "lifecycle_cost_inr": 2282500.0,
+        "shade_m2": 3652.0,
+        "stormwater_l": 7470.0,
+        "thermal_score": 3.825,
+        "reason": "Selected under 'balanced' objective (baseline LST 38.1\u00b0C, equity mult 1.831)."
+      },
+      {
+        "candidate_id": "cand-howrah-coolroof",
+        "locality_id": "howrah",
+        "locality_name": "Howrah Riverfront",
+        "latitude": 22.585,
+        "longitude": 88.33,
+        "intervention_type": "cool_roofs",
+        "quantity": 250.0,
+        "unit_name": "m2",
+        "initial_cost_inr": 60000.0,
+        "annual_maintenance_inr": 4500.0,
+        "lifecycle_cost_inr": 105000.0,
+        "shade_m2": 0.0,
+        "stormwater_l": 0.0,
+        "thermal_score": 0.528,
+        "reason": "Selected under 'balanced' objective (baseline LST 38.1\u00b0C, equity mult 1.831)."
+      }
+    ],
+    "rejected_count": 42,
+    "summary": {
+      "strategy_name": "OR-Tools Optimized Strategy",
+      "total_initial_cost_inr": 500000.0,
+      "annual_maintenance_inr": 83700.0,
+      "lifecycle_cost_inr": 2525000.0,
+      "localities_covered": 2,
+      "interventions_selected": 3,
+      "total_shade_m2": 3872.0,
+      "total_stormwater_l": 7920.0,
+      "total_thermal_score": 4.567,
+      "constraint_violations": []
+    },
+    "baselines": [
+      {
+        "strategy_name": "Baseline 1: Equal Allocation",
+        "total_initial_cost_inr": 499500.0,
+        "annual_maintenance_inr": 89910.0,
+        "lifecycle_cost_inr": 2747250.0,
+        "localities_covered": 9,
+        "interventions_selected": 9,
+        "total_shade_m2": 4395.6,
+        "total_stormwater_l": 8991.0,
+        "total_thermal_score": 3.682,
+        "constraint_violations": [
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 2: Highest Hotspot First",
+        "total_initial_cost_inr": 500000.0,
+        "annual_maintenance_inr": 90000.0,
+        "lifecycle_cost_inr": 2750000.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 4400.0,
+        "total_stormwater_l": 9000.0,
+        "total_thermal_score": 4.608,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 3: Lowest Cost First",
+        "total_initial_cost_inr": 499992.0,
+        "annual_maintenance_inr": 37499.0,
+        "lifecycle_cost_inr": 874986.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 0.0,
+        "total_stormwater_l": 0.0,
+        "total_thermal_score": 4.079,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      }
+    ],
+    "binding_constraints": [
+      "Capital budget cap is binding",
+      "Minimum locality coverage (2) is binding"
+    ],
+    "infeasibility_reason": null,
+    "explanation": [
+      "OR-Tools MIP solver found OPTIMAL allocation.",
+      "Allocated \u20b9500,000 of \u20b9500,000 across 3 interventions in 2 Kolkata localities.",
+      "All land, rooftop mutual-exclusion, diversity, and geographic coverage constraints satisfied."
+    ],
+    "approval_status": "pending_approval",
+    "created_utc": "2026-12-19T07:19:32Z",
+    "request_params": {
+      "budget_inr": 500000.0,
+      "annual_maintenance_budget_inr": null,
+      "objective": "balanced",
+      "study_locality_id": null,
+      "implementation_horizon": "year_5",
+      "min_localities_covered": 2,
+      "max_interventions": 12,
+      "require_intervention_diversity": true,
+      "target_shade_m2": 1500.0,
+      "locked_candidate_ids": [],
+      "excluded_candidate_ids": [],
+      "weight_thermal": 0.45,
+      "weight_cobenefit": 0.35,
+      "weight_equity": 0.2
+    }
+  },
+  {
+    "result_id": "opt-8386c381",
+    "solver_name": "OR-Tools SCIP/CBC MIP",
+    "solver_status": "OPTIMAL",
+    "objective": "minimum_cost",
+    "budget_inr": 1000000.0,
+    "allocated_budget_inr": 173750.0,
+    "unallocated_budget_inr": 826250.0,
+    "annual_maintenance_inr": 24975.0,
+    "lifecycle_cost_inr": 730625.0,
+    "selected_allocations": [
+      {
+        "candidate_id": "cand-central-kolkata-coolroof",
+        "locality_id": "central-kolkata",
+        "locality_name": "Central Kolkata",
+        "latitude": 22.5726,
+        "longitude": 88.3639,
+        "intervention_type": "cool_roofs",
+        "quantity": 250.0,
+        "unit_name": "m2",
+        "initial_cost_inr": 60000.0,
+        "annual_maintenance_inr": 4500.0,
+        "lifecycle_cost_inr": 105000.0,
+        "shade_m2": 0.0,
+        "stormwater_l": 0.0,
+        "thermal_score": 0.49,
+        "reason": "Selected under 'minimum_cost' objective (baseline LST 37.4\u00b0C, equity mult 1.733)."
+      },
+      {
+        "candidate_id": "cand-behala-trees",
+        "locality_id": "behala",
+        "locality_name": "Behala",
+        "latitude": 22.5015,
+        "longitude": 88.318,
+        "intervention_type": "tree_planting",
+        "quantity": 45.5,
+        "unit_name": "trees",
+        "initial_cost_inr": 113750.0,
+        "annual_maintenance_inr": 20475.0,
+        "lifecycle_cost_inr": 625625.0,
+        "shade_m2": 1001.0,
+        "stormwater_l": 2048.0,
+        "thermal_score": 0.852,
+        "reason": "Selected under 'minimum_cost' objective (baseline LST 36.3\u00b0C, equity mult 1.551)."
+      }
+    ],
+    "rejected_count": 43,
+    "summary": {
+      "strategy_name": "OR-Tools Optimized Strategy",
+      "total_initial_cost_inr": 173750.0,
+      "annual_maintenance_inr": 24975.0,
+      "lifecycle_cost_inr": 730625.0,
+      "localities_covered": 2,
+      "interventions_selected": 2,
+      "total_shade_m2": 1001.0,
+      "total_stormwater_l": 2048.0,
+      "total_thermal_score": 1.342,
+      "constraint_violations": []
+    },
+    "baselines": [
+      {
+        "strategy_name": "Baseline 1: Equal Allocation",
+        "total_initial_cost_inr": 999000.0,
+        "annual_maintenance_inr": 179820.0,
+        "lifecycle_cost_inr": 5494500.0,
+        "localities_covered": 9,
+        "interventions_selected": 9,
+        "total_shade_m2": 8791.2,
+        "total_stormwater_l": 17982.0,
+        "total_thermal_score": 7.363,
+        "constraint_violations": [
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 2: Highest Hotspot First",
+        "total_initial_cost_inr": 1000000.0,
+        "annual_maintenance_inr": 180000.0,
+        "lifecycle_cost_inr": 5500000.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 8800.0,
+        "total_stormwater_l": 18000.0,
+        "total_thermal_score": 9.216,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      },
+      {
+        "strategy_name": "Baseline 3: Lowest Cost First",
+        "total_initial_cost_inr": 1000008.0,
+        "annual_maintenance_inr": 75001.0,
+        "lifecycle_cost_inr": 1750014.0,
+        "localities_covered": 1,
+        "interventions_selected": 1,
+        "total_shade_m2": 0.0,
+        "total_stormwater_l": 0.0,
+        "total_thermal_score": 8.158,
+        "constraint_violations": [
+          "Covers 1 localities (< min 2)",
+          "Only 1 intervention type(s) (< 2 required)"
+        ]
+      }
+    ],
+    "binding_constraints": [
+      "Minimum locality coverage (2) is binding"
+    ],
+    "infeasibility_reason": null,
+    "explanation": [
+      "OR-Tools MIP solver found OPTIMAL allocation.",
+      "Allocated \u20b9173,750 of \u20b91,000,000 across 2 interventions in 2 Kolkata localities.",
+      "All land, rooftop mutual-exclusion, diversity, and geographic coverage constraints satisfied."
+    ],
+    "approval_status": "pending_approval",
+    "created_utc": "2026-12-19T07:01:58Z",
+    "request_params": {
+      "budget_inr": 1000000.0,
+      "annual_maintenance_budget_inr": null,
+      "objective": "minimum_cost",
+      "study_locality_id": null,
+      "implementation_horizon": "year_5",
+      "min_localities_covered": 2,
+      "max_interventions": 12,
+      "require_intervention_diversity": true,
+      "target_shade_m2": 1000.0,
+      "locked_candidate_ids": [],
+      "excluded_candidate_ids": [],
+      "weight_thermal": 0.45,
+      "weight_cobenefit": 0.35,
+      "weight_equity": 0.2
+    }
+  }
+]

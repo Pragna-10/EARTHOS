@@ -1,0 +1,34 @@
+[
+  {
+    "memory_id": "mem-a1bf48e1",
+    "category": "report",
+    "key": "latest_investigation_salt-lake",
+    "value": "rep-184e0bef: Investigated 2 priority Kolkata localities under Rule-based investigation. Top priority: Salt Lake (Bidhannagar) (modelled counterfactual \u0394LST -0.006 \u00b0C, est. initial cost \u20b93,500,000).",
+    "source_type": "agent_investigation",
+    "updated_utc": "2026-12-19T07:37:11Z"
+  },
+  {
+    "memory_id": "mem-3a67c833",
+    "category": "report",
+    "key": "latest_investigation_howrah",
+    "value": "rep-123248b9: Investigated 3 priority Kolkata localities under Rule-based investigation. Top priority: Howrah Riverfront (modelled counterfactual \u0394LST -0.004 \u00b0C, est. initial cost \u20b93,500,000).",
+    "source_type": "agent_investigation",
+    "updated_utc": "2026-12-19T07:26:53Z"
+  },
+  {
+    "memory_id": "mem-default-city",
+    "category": "region",
+    "key": "primary_study_area",
+    "value": "Kolkata, West Bengal, India (16x16 EPSG:32645 grid)",
+    "source_type": "stored_assumption",
+    "updated_utc": "2026-12-19T06:00:00Z"
+  },
+  {
+    "memory_id": "mem-default-currency",
+    "category": "assumption",
+    "key": "cost_currency",
+    "value": "Indian Rupees (INR \u20b9) using editable EARTHOS COOL defaults",
+    "source_type": "stored_assumption",
+    "updated_utc": "2026-12-19T06:00:00Z"
+  }
+]

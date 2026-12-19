@@ -1,0 +1,50 @@
+{
+  "planetary_stats": {
+    "global_mean_temp_c": 14.82,
+    "co2_ppm": 424.6,
+    "active_weather_systems": 14,
+    "monitored_seismic_events": 28,
+    "active_wildfire_clusters": 19,
+    "ocean_buoys_online": 1342,
+    "source_mode": "DEMO_DATA",
+    "updated_utc": "2026-12-19T06:00:00Z"
+  },
+  "markers": [
+    {
+      "id": "loc-houston-jsc",
+      "name": "Houston Mission Operations",
+      "category": "station",
+      "region": "North America",
+      "coordinates": { "lat": 29.5593, "lon": -95.0900 },
+      "severity": "nominal",
+      "summary": "Primary orbital & planetary telemetry ground station node (Demo).",
+      "metrics": { "Telemetry": "Nominal", "Uplink": "99.98%", "Latency": "18 ms" },
+      "source_mode": "DEMO_DATA",
+      "timestamp_utc": "2026-12-19T05:55:00Z"
+    },
+    {
+      "id": "eq-kuril-trench",
+      "name": "Kuril-Kamchatka Trench M6.1",
+      "category": "earthquake",
+      "region": "Northwest Pacific",
+      "coordinates": { "lat": 46.85, "lon": 152.40 },
+      "severity": "elevated",
+      "summary": "Subduction zone seismic event at 42 km depth (Demo).",
+      "metrics": { "Magnitude": "6.1 Mw", "Depth": "42.0 km", "Tsunami Risk": "Low" },
+      "source_mode": "DEMO_DATA",
+      "timestamp_utc": "2026-12-19T04:18:00Z"
+    },
+    {
+      "id": "wf-amazon-basin",
+      "name": "Mato Grosso Thermal Cluster",
+      "category": "wildfire",
+      "region": "South America",
+      "coordinates": { "lat": -12.64, "lon": -55.42 },
+      "severity": "elevated",
+      "summary": "Multi-point thermal anomaly detected by orbital IR sensors (Demo).",
+      "metrics": { "FRP": "312 MW", "Confidence": "High", "Wind": "19 km/h SE" },
+      "source_mode": "DEMO_DATA",
+      "timestamp_utc": "2026-12-19T05:10:00Z"
+    }
+  ]
+}
